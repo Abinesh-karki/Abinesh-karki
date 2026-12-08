@@ -13,7 +13,6 @@ Hey there! I'm **Abinesh Karki**, a final-year **BSc (Hons) Computer Networking 
 
 - 🎓 Final-year BSc (Hons) Computer Networking and IT Security - Islington College × London Met
 - 🔐 Studying **Ethical Hacking**, **Enterprise Networking, Security & Automation** and **Digital Investigation & E-Discovery**
-- 🛠️ Working on my final year project: a **secure document vault / centralized KYC system for Nepal**
 - 🌐 Running my own site: [kagajapatra.com](https://kagajapatra.com)
 - 🌱 Always learning, always building
 
@@ -69,7 +68,6 @@ Hey there! I'm **Abinesh Karki**, a final-year **BSc (Hons) Computer Networking 
 
 ## 🚀 What I'm Up To
 
-- 🔒 Building a secure document vault / KYC platform as my final year project
 - 🧪 Practising penetration testing and CTF-style challenges
 - 🕵️ Learning digital forensics and incident investigation
 - 🌐 Hosting and securing my own projects behind Cloudflare
