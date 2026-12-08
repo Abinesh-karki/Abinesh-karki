@@ -1,96 +1,79 @@
-<h1 align="center">Hi 👋, I'm Abinesh Karki</h1>
-<h3 align="center">Networking & Security student · Security-focused developer · Builder from Nepal 🇳🇵</h3>
+<!-- Profile Trophies -->
+<div align="center">
+  <a href="https://github.com/Abinesh-karki">
+    <img src="https://github-profile-trophy.vercel.app/?username=Abinesh-karki&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" width="84%" />
+  </a>
+</div>
 
+<div align="center">
+  <a href="https://github.com/Abinesh-karki">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B30000&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abinesh+Karki;Networking+%26+IT+Security+Student;Ethical+Hacking+%7C+Digital+Forensics;Builder+from+Nepal" alt="Typing" />
+  </a>
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<!-- Github Stats -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BSc+Computer+Networking+%26+IT+Security;Ethical+Hacking+%26+Network+Security;Building+Secure+Web+Systems" alt="Typing SVG" />
+  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="4%"> <strong>Github Stats</strong>
 </p>
 
----
+<table align="center">
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/Abinesh-karki?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abinesh-karki&theme=radical" /></a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/Abinesh-karki"><img src="https://streak-stats.demolab.com?user=Abinesh-karki&theme=radical&hide_border=true&background=0D1117&ring=B30000&fire=B30000&currStreakLabel=B30000" /></a>
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30"> **Skills**
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,html,css,mysql,git,docker,cloudflare,wireshark&perline=13" alt="Skills" />
+  </a>
+</p>
+
+### Security Toolkit:
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-b30000?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-b30000?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-b30000?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-b30000?style=for-the-badge&logo=gnometerminal&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-b30000?style=for-the-badge&logo=cisco&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-b30000?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+### Development Environments:
+![VS Code](https://img.shields.io/badge/VS_Code-b30000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-b30000?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-b30000?style=for-the-badge&logo=git&logoColor=white)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ## 🧑‍💻 About Me
 
-Hey there! I'm **Abinesh Karki**, a final-year **BSc (Hons) Computer Networking and IT Security** student at **Islington College, Nepal**, studying for a degree awarded by **London Metropolitan University (UK)**. I enjoy building web applications with security designed in from the start, and I'm especially interested in ethical hacking, network security and digital forensics.
+Final-year **BSc (Hons) Computer Networking and IT Security** student at **Islington College, Nepal** (London Metropolitan University, UK).
 
-- 🎓 Final-year BSc (Hons) Computer Networking and IT Security - Islington College × London Met
 - 🔐 Studying **Ethical Hacking**, **Enterprise Networking, Security & Automation** and **Digital Investigation & E-Discovery**
-- 🌐 Running my own site: [kagajapatra.com](https://kagajapatra.com)
-- 🌱 Always learning, always building
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Security & Networking**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Abinesh-karki?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abinesh-karki&theme=tokyonight" /></a>
-  <a href="https://github.com/Abinesh-karki?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abinesh-karki&theme=tokyonight" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Abinesh-karki"><img src="https://streak-stats.demolab.com?user=Abinesh-karki&theme=tokyonight&hide_border=true" /></a>
-</p>
-
----
-
-## 🚀 What I'm Up To
-
 - 🧪 Practising penetration testing and CTF-style challenges
 - 🕵️ Learning digital forensics and incident investigation
-- 🌐 Hosting and securing my own projects behind Cloudflare
-
----
-
-## 🛡️ Heading Into Cybersecurity
+- 🌐 Running my own site: [kagajapatra.com](https://kagajapatra.com)
 
 > *"Security is not a product, but a process."*
 
-I'm moving toward a career in cybersecurity: building systems that are secure by design, and learning to break them so I can defend them better. Connecting secure development with offensive and defensive security is where I want to be.
+<!-- Social Links -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/abinesh-karki-27a807218/"><img src="https://img.shields.io/badge/LinkedIn-b30000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/abinesh.karki/"><img src="https://img.shields.io/badge/Instagram-b30000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://kagajapatra.com"><img src="https://img.shields.io/badge/Website-12100E?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</div>
 
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://kagajapatra.com"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/Abinesh-karki"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/abinesh-karki-27a807218/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/abinesh.karki/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abinesh-karki&color=blueviolet" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Abinesh-karki&color=b30000&style=for-the-badge" alt="profile views" />
 </p>
