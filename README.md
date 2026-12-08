@@ -57,12 +57,12 @@ Hey there! I'm **Abinesh Karki**, a final-year **BSc (Hons) Computer Networking 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Abinesh-karki&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abinesh-karki&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/Abinesh-karki?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abinesh-karki&theme=tokyonight" /></a>
+  <a href="https://github.com/Abinesh-karki?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abinesh-karki&theme=tokyonight" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abinesh-karki&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/Abinesh-karki"><img src="https://streak-stats.demolab.com?user=Abinesh-karki&theme=tokyonight&hide_border=true" /></a>
 </p>
 
 ---
