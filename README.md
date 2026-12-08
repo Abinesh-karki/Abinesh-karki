@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Abinesh Karki</h1>
-<h3 align="center">Computing student · Security-focused developer · Builder from Nepal 🇳🇵</h3>
+<h3 align="center">Networking & Security student · Security-focused developer · Builder from Nepal 🇳🇵</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-year+Computing+Student;Ethical+Hacking+%26+Network+Security;Building+Secure+Web+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BSc+Computer+Networking+%26+IT+Security;Ethical+Hacking+%26+Network+Security;Building+Secure+Web+Systems" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-Hey there! I'm **Abinesh Karki**, a final-year Computing student at **Islington College, Nepal**, studying for a degree awarded by **London Metropolitan University (UK)**. I enjoy building web applications with security designed in from the start, and I'm especially interested in ethical hacking, network security and digital forensics.
+Hey there! I'm **Abinesh Karki**, a final-year **BSc (Hons) Computer Networking and IT Security** student at **Islington College, Nepal**, studying for a degree awarded by **London Metropolitan University (UK)**. I enjoy building web applications with security designed in from the start, and I'm especially interested in ethical hacking, network security and digital forensics.
 
-- 🎓 Final-year BSc (Hons) Computing student - Islington College × London Met
+- 🎓 Final-year BSc (Hons) Computer Networking and IT Security - Islington College × London Met
 - 🔐 Studying **Ethical Hacking**, **Enterprise Networking, Security & Automation** and **Digital Investigation & E-Discovery**
 - 🛠️ Working on my final year project: a **secure document vault / centralized KYC system for Nepal**
 - 🌐 Running my own site: [kagajapatra.com](https://kagajapatra.com)
