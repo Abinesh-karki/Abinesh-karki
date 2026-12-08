@@ -1,10 +1,3 @@
-<!-- Profile Trophies -->
-<div align="center">
-  <a href="https://github.com/Abinesh-karki">
-    <img src="https://github-profile-trophy.vercel.app/?username=Abinesh-karki&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" width="84%" />
-  </a>
-</div>
-
 <div align="center">
   <a href="https://github.com/Abinesh-karki">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B30000&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abinesh+Karki;Networking+%26+IT+Security+Student;Ethical+Hacking+%7C+Digital+Forensics;Builder+from+Nepal" alt="Typing" />
