@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Abinesh-karki">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B30000&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abinesh+Karki;Networking+%26+IT+Security+Student;Ethical+Hacking+%7C+Digital+Forensics;Builder+from+Nepal" alt="Typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B30000&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abinesh+Karki;Networking+%26+IT+Security+Student;Ethical+Hacking+%7C+Digital+Forensics" alt="Typing" />
   </a>
 </div>
 
@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,html,css,mysql,git,docker,cloudflare,wireshark&perline=13" alt="Skills" />
+    <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,html,css,mysql,git,docker,cloudflare&perline=13" alt="Skills" />
   </a>
 </p>
 
