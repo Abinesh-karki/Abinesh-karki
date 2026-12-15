@@ -54,6 +54,7 @@ Final-year **BSc (Hons) Computer Networking and IT Security** student at **Islin
 - 🔐 Studying **Ethical Hacking**, **Enterprise Networking, Security & Automation** and **Digital Investigation & E-Discovery**
 - 🧪 Practising penetration testing and CTF-style challenges
 - 🕵️ Learning digital forensics and incident investigation
+- 💼 Portfolio: [abineshkarki.com.np](https://abineshkarki.com.np)
 - 🌐 Running my own site: [kagajapatra.com](https://kagajapatra.com)
 
 > *"Security is not a product, but a process."*
@@ -62,6 +63,7 @@ Final-year **BSc (Hons) Computer Networking and IT Security** student at **Islin
 <div align="center">
   <a href="https://www.linkedin.com/in/abinesh-karki-27a807218/"><img src="https://img.shields.io/badge/LinkedIn-b30000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/abinesh.karki/"><img src="https://img.shields.io/badge/Instagram-b30000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://abineshkarki.com.np"><img src="https://img.shields.io/badge/Portfolio-b30000?style=for-the-badge&logo=aboutdotme&logoColor=white" /></a>
   <a href="https://kagajapatra.com"><img src="https://img.shields.io/badge/Website-12100E?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </div>
 
