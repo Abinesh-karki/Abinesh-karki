@@ -55,7 +55,6 @@ Final-year **BSc (Hons) Computer Networking and IT Security** student at **Islin
 - 🧪 Practising penetration testing and CTF-style challenges
 - 🕵️ Learning digital forensics and incident investigation
 - 💼 Portfolio: [abineshkarki.com.np](https://abineshkarki.com.np)
-- 🌐 Running my own site: [kagajapatra.com](https://kagajapatra.com)
 
 > *"Security is not a product, but a process."*
 
